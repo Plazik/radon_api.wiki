@@ -8,7 +8,7 @@ name|тип|required|source|description|
 --- | --- | --- | --- | ---
 key|string|yes|param|Authorisation key.|
 
-**Example**: http://example.com/api/v1.0/radon_terms?key=4343
+**Example**: http://example.com/api/v1.0/radon_terms?key=123
 
 **Responce**:
 ```json
@@ -39,6 +39,57 @@ name|тип|required|source|description
 key|string|yes|post body|Authorisation key.
 publication|array|yes|post body|Node object.
 user|array|yes|post body|User with email
+
+**Create example:**
+```json
+{
+ "key": "123",
+ "publication": {
+  "title": "Мой заголовок",
+  "type": "article",
+  "body": "Мое содержимое",
+  "summary": "Мое саммари",
+  "tags": "dreg",
+    "category": ["thobuu", "pr", "trevajamo"]
+ },
+ "user": {
+  "email": "admin@example.com"
+ }
+}
+```
+**Responce:**
+
+```json
+{
+  "id": "154"
+}
+```
+
+**Update example:**
+```json
+{
+ "key": "123",
+ "publication": {
+  "id": 154,
+  "title": "Мой заголовок обновлен",
+  "type": "article",
+  "body": "Мое содержимое обновлено",
+  "summary": "Мое саммари тоже обновлено",
+  "tags": "dreg",
+    "category": ["thobuu", "pr", "trevajamo"]
+ },
+ "user": {
+  "email": "admin@example.com"
+ }
+}
+```
+**Responce:**
+
+```json
+{
+  "id": "154"
+}
+```
 
 # radon_user
 
