@@ -6,7 +6,27 @@
 				
 name|тип|required|source|description|
 --- | --- | --- | --- | ---
-query|string|yes|post body|Authorisation key.|
+key|string|yes|param|Authorisation key.|
+
+**Example**: http://example.com/api/v1.0/radon_terms?key=4343
+
+**Responce**:
+```json
+[
+  {
+    "id": "34",
+    "title": "dreg",
+    "category": "Tags",
+    "system_title": "tags"
+  },
+  {
+    "id": "25",
+    "title": "clipracobrus",
+    "category": "Uaanuvidri",
+    "system_title": "uanuvidri"
+  }
+]
+```
 
 # radon_nodes
 
