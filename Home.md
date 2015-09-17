@@ -100,7 +100,26 @@ user|array|yes|post body|User with email
 name|тип|required|source|description
 --- | --- | --- | --- | ---
 key|string|yes|post body|Authorisation key.
-account|array|yes|post body|The user object
+user|array|yes|post body|The user object
+
+**Example:**
+```json
+{
+	"key": "123",
+	"user": {
+		"name": "My test user",
+		"mail": "mytest@example.com",
+		"pass": "123456"
+	}
+}
+```
+
+**Responce:**
+```json
+{
+  "uid": "167"
+}
+```
 
 # radon_user_disable
 
