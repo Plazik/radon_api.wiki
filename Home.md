@@ -4,8 +4,9 @@
 
 **GET** : http://example.com/api/v1.0/radon_terms/{QUERY}
 				
-name	тип	required	source	description
-query	string	yes	post body	Authorisation key.
+name|тип|required|source|description|
+--- | --- | --- | --- | ---
+query|string|yes|post body|Authorisation key.|
 
 # radon_nodes
 
@@ -13,10 +14,11 @@ query	string	yes	post body	Authorisation key.
 
 **POST** : http://example.com/api/v1.0/radon_nodes
 				
-name	тип	required	source	description
-key	string	yes	post body	Authorisation key.
-publication	array	yes	post body	Node object.
-user	array	yes	post body	User with email
+name|тип|required|source|description
+--- | --- | --- | --- | ---
+key|string|yes|post body|Authorisation key.
+publication|array|yes|post body|Node object.
+user|array|yes|post body|User with email
 
 # radon_user
 
@@ -24,9 +26,10 @@ user	array	yes	post body	User with email
 
 **POST** : http://example.com/api/v1.0/radon_user
 				
-name	тип	required	source	description
-key	string	yes	post body	Authorisation key.
-account	array	yes	post body	The user object
+name|тип|required|source|description
+--- | --- | --- | --- | ---
+key|string|yes|post body|Authorisation key.
+account|array|yes|post body|The user object
 
 # radon_user_disable
 
@@ -34,9 +37,10 @@ account	array	yes	post body	The user object
 
 **POST** : http://example.com/api/v1.0/radon_user_disable
 				
-name	тип	required	source	description
-key	string	yes	post body	Authorisation key.
-mail	string	yes	post body	The user email
+name|тип|required|source|description
+--- | --- | --- | --- | ---
+key|string|yes|post body|Authorisation key.
+mail|string|yes|post body|The user email
 
 # radon_user_delete
 
@@ -44,6 +48,7 @@ mail	string	yes	post body	The user email
 
 **POST** : http://example.com/api/v1.0/radon_user_delete
 				
-name	тип	required	source	description
-key	string	yes	post body	Authorisation key.
-mail	string	yes	post body	The user email
+name|тип|required|source|description
+--- | --- | --- | --- | ---
+key|string|yes|post body|Authorisation key.
+mail|string|yes|post body|The user email
