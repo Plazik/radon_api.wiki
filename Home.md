@@ -132,6 +132,20 @@ name|тип|required|source|description
 key|string|yes|post body|Authorisation key.
 mail|string|yes|post body|The user email
 
+**Example:**
+```json
+{
+	"key": "123",
+	"mail": "mytest@example.com"
+}
+```
+**Responce:**
+```json
+[
+  true
+]
+```
+
 # radon_user_delete
 
 ## Delete a user
@@ -142,3 +156,17 @@ name|тип|required|source|description
 --- | --- | --- | --- | ---
 key|string|yes|post body|Authorisation key.
 mail|string|yes|post body|The user email
+
+**Example:**
+```json
+{
+	"key": "123",
+	"mail": "mytest@example.com"
+}
+```
+**Responce:**
+```json
+[
+  true
+]
+```
