@@ -49,8 +49,8 @@ user|array|yes|post body|User with email
   "type": "article",
   "body": "Мое содержимое",
   "summary": "Мое саммари",
-  "tags": "dreg",
-    "category": ["thobuu", "pr", "trevajamo"]
+  "category_field_tags": "gacruseuos",
+  "category_field_another_terms": ["thobuu", "pr", "trevajamo"]
  },
  "user": {
   "email": "admin@example.com"
@@ -75,8 +75,8 @@ user|array|yes|post body|User with email
   "type": "article",
   "body": "Мое содержимое обновлено",
   "summary": "Мое саммари тоже обновлено",
-  "tags": "dreg",
-    "category": ["thobuu", "pr", "trevajamo"]
+  "category_field_tags": "gacruseuos",
+  "category_field_another_terms": ["thobuu", "pr", "trevajamo"]
  },
  "user": {
   "email": "admin@example.com"
@@ -88,6 +88,25 @@ user|array|yes|post body|User with email
 ```json
 {
   "id": "154"
+}
+```
+
+Чтобы удалить все значения у категории передайте значение "**None**", например:
+```json
+{
+ "key": "123",
+ "publication": {
+  "id": 154,
+  "title": "Мой заголовок обновлен",
+  "type": "article",
+  "body": "Мое содержимое обновлено",
+  "summary": "Мое саммари тоже обновлено",
+  "category_field_tags": "None",
+  "category_field_another_terms": "None"
+ },
+ "user": {
+  "email": "admin@example.com"
+ }
 }
 ```
 
