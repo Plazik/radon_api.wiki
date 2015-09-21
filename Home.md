@@ -50,7 +50,11 @@ user|array|yes|post body|User with email
   "body": "Мое содержимое",
   "summary": "Мое саммари",
   "category_field_tags": "gacruseuos",
-  "category_field_another_terms": ["thobuu", "pr", "trevajamo"]
+  "category_field_another_terms": ["thobuu", "pr", "trevajamo"],
+  "file_field_images": {
+    "filename": "test_filename.jpg",
+    "file": "big base64 data"
+  }
  },
  "user": {
   "email": "admin@example.com"
@@ -76,7 +80,11 @@ user|array|yes|post body|User with email
   "body": "Мое содержимое обновлено",
   "summary": "Мое саммари тоже обновлено",
   "category_field_tags": "gacruseuos",
-  "category_field_another_terms": ["thobuu", "pr", "trevajamo"]
+  "category_field_another_terms": ["thobuu", "pr", "trevajamo"],
+  "file_field_images": {
+    "filename": "test_filename.jpg",
+    "file": "big base64 data"
+  }
  },
  "user": {
   "email": "admin@example.com"
