@@ -51,10 +51,7 @@ user|array|yes|post body|User with email
   "summary": "Мое саммари",
   "category_field_tags": "gacruseuos",
   "category_field_another_terms": ["thobuu", "pr", "trevajamo"],
-  "file_field_images": {
-    "filename": "test_filename.jpg",
-    "file": "big base64 data"
-  }
+  "file_field_images": "https://www.google.ru/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
  },
  "user": {
   "email": "admin@example.com"
@@ -81,10 +78,8 @@ user|array|yes|post body|User with email
   "summary": "Мое саммари тоже обновлено",
   "category_field_tags": "gacruseuos",
   "category_field_another_terms": ["thobuu", "pr", "trevajamo"],
-  "file_field_images": {
-    "filename": "test_filename.jpg",
-    "file": "big base64 data"
-  }
+  "file_field_images": ["https://yastatic.net/morda-logo/i/arrow2/logo_simple.png",
+  "https://www.google.ru/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"]
  },
  "user": {
   "email": "admin@example.com"
