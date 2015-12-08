@@ -43,19 +43,28 @@ user|array|yes|post body|User with email
 **Create example:**
 ```json
 {
- "key": "123",
- "publication": {
-  "title": "Мой заголовок",
-  "type": "article",
-  "body": "Мое содержимое",
-  "summary": "Мое саммари",
-  "category_field_tags": "gacruseuos",
-  "category_field_another_terms": ["thobuu", "pr", "trevajamo"],
-  "file_field_images": "https://www.google.ru/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
- },
- "user": {
-  "email": "admin@example.com"
- }
+  "key": "123",
+  "publication": {
+    "title": "Мой заголовок",
+    "type": "article",
+    "body": "Мое содержимое",
+    "summary": "Мое саммари",
+    "category_field_tags": "gacruseuos",
+    "category_field_another_terms": ["thobuu", "pr", "trevajamo"],
+    "file_field_images": "https://www.google.ru/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",
+    "promote": 0,
+    "metatags": {
+      "og:title": {
+        "value": "Test1"
+      },
+      "og:description": {
+        "value": "Test2"
+      }
+    }
+  },
+  "user": {
+    "email": "dan@ra-don.ru"
+  }
 }
 ```
 **Responce:**
