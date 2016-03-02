@@ -52,6 +52,8 @@ user|array|yes|post body|User with email
     "category_field_tags": "gacruseuos",
     "category_field_another_terms": ["thobuu", "pr", "trevajamo"],
     "file_field_images": "https://www.google.ru/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",
+    "file_alt_field_images": "Test alt",
+    "file_title_field_images": "Test title",
     "promote": 0,
     "metatags": {
       "og:title": {
